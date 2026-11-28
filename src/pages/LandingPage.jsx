@@ -15,6 +15,7 @@ import {
   Zap
 } from 'lucide-react';
 import InteractiveDoodleBackground from '../components/InteractiveDoodleBackground';
+import HoverMember from '../components/HoverMember';
 
 export default function LandingPage({ onGetStarted, onAdminLogin }) {
   return (
@@ -133,6 +134,14 @@ export default function LandingPage({ onGetStarted, onAdminLogin }) {
           </div>
         </div>
       </main>
+
+      {/* Interactive Buzzworthy-style Hover Showcase (Skiper6 Style) */}
+      <div className="relative z-10">
+        <HoverMember 
+          defaultName="CYBEX D COUNCIL"
+          defaultSubtitle="Official Class Representatives & Section Coordinators"
+        />
+      </div>
 
       {/* Footer */}
       <footer className="border-t border-white/10 bg-black/60 backdrop-blur-md py-4 text-center text-xs text-zinc-500 relative z-10">
